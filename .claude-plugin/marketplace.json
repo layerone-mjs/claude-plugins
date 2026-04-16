@@ -1,0 +1,17 @@
+{
+  "name": "mike-plugins",
+  "owner": {
+    "name": "Mike Simmons"
+  },
+  "plugins": [
+    {
+      "name": "notebooklm",
+      "source": {
+        "source": "github",
+        "repo": "layerone-mjs/notebooklm-cc",
+        "ref": "v0.1.0"
+      },
+      "description": "Programmatic access to Google NotebookLM — create notebooks, add sources, chat, generate podcasts / videos / quizzes / flashcards / infographics / slide decks, and download artifacts. Wraps the community-authored notebooklm-py skill."
+    }
+  ]
+}
